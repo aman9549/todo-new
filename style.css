@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: gray;
+
+}
+
+.container h1{
+    font-size: 50px;
+}
+
+.container input{
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+
+.add-btn{
+    width: 120px;
+    height: 35px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+
+
+
+
+/* CSS */
+.button-31 {
+  background-color: #222;
+  border-radius: 4px;
+  border-style: none;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: "Farfetch Basis","Helvetica Neue",Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0;
+  max-width: none;
+  min-height: 44px;
+  min-width: 10px;
+  outline: none;
+  overflow: hidden;
+  padding: 9px 20px 8px;
+  position: relative;
+  text-align: center;
+  text-transform: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: 150px;
+}
+
+.button-31:hover,
+.button-31:focus {
+  opacity: .75;
+}
+
+.container ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.container li{
+    list-style: none;
+    background: #2a2a2b;
+    min-width: 500px;
+    color: cyan;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 6fr 1fr;
+}
+
+li i{
+color: red;
+cursor: pointer;
+}
